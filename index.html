@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consorcio Mundial del Mármol: mármol natural, acabados y formatos para proyectos residenciales y comerciales.">
+  <title>Consorcio Mundial del Mármol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <img src="images/logo.png" alt="Consorcio Mundial del Mármol">
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#aplicaciones">Aplicaciones</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="btn btn-gold header-cta" href="#contacto">Cotiza ahora <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Piedra natural · calidad excepcional</p>
+        <h1>Mármol natural para proyectos que dejan huella</h1>
+        <div class="ornament"><span></span><b>✦</b><span></span></div>
+        <p>Materiales nobles, acabados excepcionales y formatos versátiles para arquitectos, diseñadores y constructores que buscan calidad sin compromiso.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#productos">Conoce nuestros mármoles <span>→</span></a>
+          <a class="btn btn-outline" href="#contacto">Solicitar información</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Colección seleccionada</p>
+        <h2>Nuestros mármoles</h2>
+        <p>Explora la colección. Al seleccionar una pieza, la ficha técnica se actualiza automáticamente.</p>
+      </div>
+
+      <div class="products-layout">
+        <div class="carousel-shell reveal">
+          <button class="carousel-arrow prev" aria-label="Producto anterior">‹</button>
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack"></div>
+          </div>
+          <button class="carousel-arrow next" aria-label="Producto siguiente">›</button>
+          <div class="carousel-dots" id="carouselDots" aria-label="Indicadores del carrusel"></div>
+        </div>
+
+        <article class="product-info reveal" aria-live="polite">
+          <p class="eyebrow">Ficha técnica</p>
+          <h3 id="productTitle">Negro Querétaro</h3>
+          <p class="product-tone" id="productTone">Mármol oscuro con veta elegante y alto contraste.</p>
+          <div class="product-divider"><span></span><b>✦</b><span></span></div>
+          <div class="info-columns">
+            <div>
+              <h4>Acabados</h4>
+              <ul id="finishList"></ul>
+            </div>
+            <div>
+              <h4>Formatos y medidas</h4>
+              <div class="measure-columns" id="measureColumns"></div>
+            </div>
+          </div>
+          <a class="text-link" href="#contacto">Solicitar cotización de este material →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section applications" id="aplicaciones">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Posibilidades sin límite</p>
+        <h2>Aplicaciones que inspiran</h2>
+      </div>
+      <div class="application-grid">
+        <article class="application-card reveal"><img src="images/banos.jpg" alt="Mármol aplicado en baños"><div><span>♨</span><h3>Baños</h3></div></article>
+        <article class="application-card reveal"><img src="images/cocinas.jpg" alt="Mármol aplicado en cocinas"><div><span>▦</span><h3>Cocinas</h3></div></article>
+        <article class="application-card reveal"><img src="images/escaleras.jpg" alt="Mármol aplicado en escaleras"><div><span>⌁</span><h3>Escaleras</h3></div></article>
+        <article class="application-card reveal"><img src="images/pisos.jpg" alt="Mármol aplicado en pisos"><div><span>▧</span><h3>Pisos</h3></div></article>
+        <article class="application-card reveal"><img src="images/revestimientos.jpg" alt="Mármol aplicado en revestimientos"><div><span>▥</span><h3>Revestimientos</h3></div></article>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="about-image reveal"><img src="images/pisos.jpg" alt="Aplicación de mármol en interior"></div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">Experiencia y confianza</p>
+        <h2>Materiales que elevan cada espacio</h2>
+        <p>En Consorcio Mundial del Mármol acercamos una selección de mármoles naturales para proyectos residenciales, comerciales y arquitectónicos.</p>
+        <p>Trabajamos con distintos acabados, formatos estándar y medidas especiales para adaptarnos a las necesidades de cada proyecto.</p>
+        <a class="btn btn-outline" href="#contacto">Hablemos de tu proyecto</a>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contacto">
+      <div class="contact-intro reveal">
+        <p class="eyebrow">Asesoría personalizada</p>
+        <h2>Hablemos de tu proyecto</h2>
+        <p>Nuestro equipo está listo para ayudarte a elegir el material, acabado y formato adecuado.</p>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="btn btn-gold" href="https://wa.me/525512345678?text=Hola,%20quiero%20información%20sobre%20sus%20mármoles" target="_blank" rel="noopener">Escríbenos por WhatsApp <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-item"><span>◉</span><div><b>WhatsApp</b><a href="https://wa.me/525512345678" target="_blank" rel="noopener">+52 55 1234 5678</a></div></div>
+    <div class="footer-item"><span>☎</span><div><b>Teléfono</b><a href="tel:+525512345678">+52 55 1234 5678</a></div></div>
+    <div class="footer-item"><span>✉</span><div><b>Correo</b><a href="mailto:info@consorciomarmol.com">info@consorciomarmol.com</a></div></div>
+    <div class="footer-item"><span>⌖</span><div><b>Showroom</b><p>Ciudad de México · con cita previa</p></div></div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/525512345678?text=Hola,%20quiero%20cotizar%20mármol" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><img src="images/whatsapp.png" alt="WhatsApp"></a>
+
+  <script src="app.js"></script>
+</body>
+</html>

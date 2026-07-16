@@ -15,26 +15,22 @@ const measures = [
 ];
 
 const products = [
-  {name:"Avory", image:"images/avory.jpeg", tone:"Tono claro y cálido con apariencia suave.", position:"50% 21%"},
-  {name:"Beige Maya", image:"images/beiga maya.jpeg", tone:"Beige natural con veta orgánica y elegante.", position:"50% 18%"},
-  {name:"Blanco Arena", image:"images/blanco arena.jpeg", tone:"Mármol gris claro con textura sobria.", position:"50% 18%"},
-  {name:"Blanco Bellagio", image:"images/blanco bellagio.jpeg", tone:"Blanco limpio con vetas sutiles y finas.", position:"50% 18%"},
-  {name:"Blanco Cristal", image:"images/blanco cristal.jpeg", tone:"Blanco luminoso con acabado refinado.", position:"50% 18%"},
-  {name:"Café Granate", image:"images/cafe granate.jpeg", tone:"Mármol café con carácter y profundidad visual.", position:"50% 19%"},
-  {name:"Café Tabaco", image:"images/cafe tabaco.jpeg", tone:"Tono café tabaco de presencia clásica.", position:"50% 18%"},
-  {name:"Crema Córdoba", image:"images/crema cordoba.jpeg", tone:"Crema uniforme y versátil para espacios cálidos.", position:"50% 18%"},
-  {name:"Dorado Tepexi", image:"images/dorado tepexi.jpeg", tone:"Tono dorado suave, ideal para espacios elegantes.", position:"50% 18%"},
-  {name:"Grey Galaxy", image:"images/grey galaxy.jpeg", tone:"Gris oscuro con veta llamativa y moderna.", position:"50% 18%"},
-  {name:"Negro Querétaro", image:"images/muestra1.jpeg", tone:"Mármol oscuro con veta elegante y alto contraste.", position:"50% 18%"},
-  {name:"Rojo Bresia", image:"images/rojo bresia.jpeg", tone:"Rojo cálido con veta dramática y distintiva.", position:"50% 18%"},
-  {name:"Santo Tomás", image:"images/Santo tomas.jpeg", tone:"Tono café profundo con identidad sobria.", position:"50% 18%"},
-  {name:"Serpentino", image:"images/serpentino.jpeg", tone:"Beige vetado con textura natural envolvente.", position:"50% 18%"},
-  {name:"Travertino Fiorito", image:"images/travertino fiorito.jpeg", tone:"Travertino claro de apariencia clásica.", position:"50% 18%"},
-  {name:"Travertino Rojo Fiorito", image:"images/travertino rojo fiorito.jpeg", tone:"Travertino rojizo con fuerte personalidad.", position:"50% 18%"},
-  {name:"Travertino Rojo Veta", image:"images/travertino rojo veta.jpeg", tone:"Veta lineal rojiza con gran impacto visual.", position:"50% 18%"},
-  {name:"Travertino Xalapa Veta", image:"images/trtavertino xalapa veta.jpeg", tone:"Beige claro vetado, de estilo cálido y uniforme.", position:"50% 18%"},
-  {name:"Veteado", image:"images/veteado.jpeg", tone:"Textura vetada de inspiración contemporánea.", position:"50% 18%"},
-  {name:"Xalapa Corte Fiorito", image:"images/xalapa corte fiorito.jpeg", tone:"Acabado beige con patrón natural y elegante.", position:"50% 18%"}
+  {name:"Avory", image:"images/Avory.png", tone:"Tono claro y cálido con apariencia suave.", position:"50% 50%"},
+  {name:"Beige Maya", image:"images/beige maya.png", tone:"Beige natural con veta orgánica y elegante.", position:"50% 50%"},
+  {name:"Blanco Arena", image:"images/blanco arena.png", tone:"Mármol claro con textura sobria y versátil.", position:"50% 50%"},
+  {name:"Blanco Bellagio", image:"images/blanco bellagio.png", tone:"Blanco limpio con vetas sutiles y finas.", position:"50% 50%"},
+  {name:"Blanco Cristal", image:"images/blanco cristal.png", tone:"Blanco luminoso con acabado refinado.", position:"50% 50%"},
+  {name:"Café Granate", image:"images/cafe granate.png", tone:"Mármol café con carácter y profundidad visual.", position:"50% 50%"},
+  {name:"Café Tabaco", image:"images/cafe tabaco.png", tone:"Tono café tabaco de presencia clásica.", position:"50% 50%"},
+  {name:"Crema Córdoba", image:"images/crema cordoba.png", tone:"Crema uniforme y versátil para espacios cálidos.", position:"50% 50%"},
+  {name:"Dorado Tepexi", image:"images/dorado tepexi.png", tone:"Tono dorado suave, ideal para espacios elegantes.", position:"50% 50%"},
+  {name:"Grey Galaxy", image:"images/galaxy gray.png", tone:"Gris oscuro con veta llamativa y moderna.", position:"50% 50%"},
+  {name:"Negro Querétaro", image:"images/Negro queretaro.png", tone:"Mármol oscuro con veta elegante y alto contraste.", position:"50% 50%"},
+  {name:"Rojo Bresia", image:"images/rojo bresia.png", tone:"Rojo cálido con veta dramática y distintiva.", position:"50% 50%"},
+  {name:"Santo Tomás", image:"images/santo tomas.png", tone:"Tono café profundo con identidad sobria.", position:"50% 50%"},
+  {name:"Serpentino", image:"images/serpentino.png", tone:"Beige vetado con textura natural envolvente.", position:"50% 50%"},
+  {name:"Travertino Fiorito", image:"images/travertino fiorito.png", tone:"Travertino claro de apariencia clásica.", position:"50% 50%"},
+  {name:"Travertino Rojo Fiorito", image:"images/travertino rojo fiorito.png", tone:"Travertino rojizo con fuerte personalidad.", position:"50% 50%"}
 ];
 
 const track = document.querySelector("#carouselTrack");

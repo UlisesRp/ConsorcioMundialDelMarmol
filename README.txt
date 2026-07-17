@@ -7,8 +7,8 @@ Archivos principales:
 - carpeta images
 
 ANTES DE PUBLICAR:
-1. Cambia el WhatsApp 525512345678 por el número real en index.html.
-2. Cambia el teléfono, correo y ubicación del footer.
+1. WhatsApp configurado: +52 296 114 1205.
+2. El footer muestra únicamente el contacto de WhatsApp.
 3. Revisa los nombres de producto y ortografía con el cliente.
 4. Abre index.html en el navegador para probarlo.
 

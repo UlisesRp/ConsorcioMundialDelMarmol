@@ -7,6 +7,7 @@
   --muted: #66605a;
   --line: rgba(173,121,32,.28);
   --white: #fffdf9;
+  --logo-bg: #fdfaf5;
   --shadow: 0 18px 45px rgba(44,34,20,.12);
 }
 *{box-sizing:border-box}
@@ -16,9 +17,9 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
 
-.site-header{position:sticky;top:0;z-index:50;height:96px;padding:10px 4vw;display:flex;align-items:center;gap:28px;background:rgba(255,253,249,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
-.brand{width:260px;flex:none}
-.brand img{width:100%;height:76px;object-fit:contain;object-position:left center}
+.site-header{position:sticky;top:0;z-index:50;height:112px;padding:8px 4vw;display:flex;align-items:center;gap:28px;background:var(--logo-bg);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.brand{width:190px;flex:none;display:flex;align-items:center}
+.brand img{width:auto;height:96px;max-width:100%;object-fit:contain;object-position:left center}
 .main-nav{margin-left:auto;display:flex;gap:34px;align-items:center}
 .main-nav a{position:relative;font-family:"Cormorant Garamond",serif;font-weight:700;text-transform:uppercase;font-size:16px;letter-spacing:.03em}
 .main-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-10px;height:2px;background:var(--gold);transition:.25s}
@@ -31,7 +32,7 @@ button{font:inherit}
 .btn-gold{background:linear-gradient(135deg,#9e6816,#c49132);color:#fff}
 .btn-outline{background:rgba(255,255,255,.55);color:var(--ink)}
 
-.hero{position:relative;min-height:600px;display:flex;align-items:center;background:url("images/hero-marble.jpg") center/cover no-repeat;overflow:hidden}
+.hero{position:relative;min-height:600px;display:flex;align-items:center;background:url("images/herocontent.png") center/cover no-repeat;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(248,244,237,.98) 0%,rgba(248,244,237,.92) 35%,rgba(248,244,237,.15) 67%,rgba(0,0,0,.04) 100%)}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,rgba(247,242,233,.7))}
 .hero-copy{position:relative;z-index:2;width:min(680px,90%);margin-left:4vw;padding:70px 0}
@@ -88,9 +89,9 @@ button{font:inherit}
 .application-card{position:relative;min-height:300px;overflow:hidden;border-radius:6px;background:#111}
 .application-card img{width:100%;height:100%;object-fit:cover;transition:.45s}
 .application-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(15,14,12,.95))}
-.application-card div{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:20px;text-align:center;color:#fff}
-.application-card span{color:var(--gold-soft);font-size:28px}
-.application-card h3{margin:6px 0 0;font-family:"Cormorant Garamond",serif;text-transform:uppercase;font-size:25px}
+.application-card div{position:absolute;z-index:2;left:0;right:0;bottom:0;width:100%;padding:20px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff}
+.application-card span{display:block;color:var(--gold-soft);font-size:28px;line-height:1}
+.application-card h3{width:100%;max-width:100%;margin:8px 0 0;font-family:"Cormorant Garamond",serif;text-transform:uppercase;text-align:center;font-size:clamp(20px,2vw,25px);line-height:1.05;overflow-wrap:anywhere}
 .application-card:hover img{transform:scale(1.07)}
 
 .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
@@ -104,13 +105,38 @@ button{font:inherit}
 .contact-strip h2{font-size:52px}
 .contact-strip p{margin-bottom:0}
 
-.site-footer{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:35px 4vw;background:#171715 url("images/hero-marble.jpg") center/cover;color:#fff}
-.site-footer::before{content:"";position:fixed;display:none}
-.footer-item{display:flex;align-items:center;gap:18px;padding:8px 24px;border-right:1px solid rgba(255,255,255,.3);background:rgba(18,18,17,.9)}
-.footer-item:last-child{border:0}
-.footer-item>span{font-size:34px;color:var(--gold-soft)}
-.footer-item b{display:block;text-transform:uppercase;font-size:12px}
-.footer-item a,.footer-item p{font-size:12px;margin:2px 0;color:#ddd}
+.site-footer{
+  position:relative;
+  min-height:390px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:72px 5vw 30px;
+  overflow:hidden;
+  color:#fff;
+  text-align:center;
+  background:
+    linear-gradient(180deg,rgba(12,11,9,.72),rgba(12,11,9,.90)),
+    url("images/herocontent.png") center 52%/cover no-repeat;
+}
+.site-footer::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 25%,rgba(213,177,105,.12),transparent 48%);
+  pointer-events:none;
+}
+.footer-content{position:relative;z-index:1;width:min(760px,100%);margin:0 auto}
+.footer-eyebrow{margin-bottom:12px;color:var(--gold-soft)}
+.footer-content h2{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(38px,5vw,62px);font-weight:600;line-height:1.02}
+.footer-description{max-width:620px;margin:16px auto 28px;color:rgba(255,255,255,.84);font-size:16px}
+.footer-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:15px;max-width:100%;padding:14px 24px;border:1px solid rgba(213,177,105,.72);background:rgba(8,8,7,.38);backdrop-filter:blur(5px);transition:.25s}
+.footer-whatsapp:hover{transform:translateY(-2px);border-color:var(--gold-soft);background:rgba(173,121,32,.22)}
+.footer-whatsapp img{width:46px;height:46px;flex:none;object-fit:contain}
+.footer-whatsapp span{display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.25}
+.footer-whatsapp b{text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:var(--gold-soft)}
+.footer-whatsapp small{margin-top:5px;font-size:16px;color:#fff}
+.footer-copyright{margin:38px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12px;color:rgba(255,255,255,.66)}
 .floating-whatsapp{position:fixed;z-index:60;right:22px;bottom:22px;width:64px;height:64px;display:flex;align-items:center;justify-content:center;border-radius:16px;overflow:hidden;background:transparent;box-shadow:0 12px 28px rgba(0,0,0,.24);transition:transform .25s ease}.floating-whatsapp:hover{transform:translateY(-3px) scale(1.04)}.floating-whatsapp img{width:100%;height:100%;object-fit:cover;display:block}
 
 .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
@@ -120,17 +146,14 @@ button{font:inherit}
   .main-nav{gap:18px}
   .header-cta{display:none}
   .application-grid{grid-template-columns:repeat(3,1fr)}
-  .site-footer{grid-template-columns:repeat(2,1fr)}
-  .footer-item:nth-child(2){border-right:0}
-  .footer-item{border-bottom:1px solid rgba(255,255,255,.2)}
 }
 
 @media(max-width:800px){
-  .site-header{height:80px}
-  .brand{width:190px}
-  .brand img{height:60px}
+  .site-header{height:92px}
+  .brand{width:150px}
+  .brand img{height:78px}
   .menu-toggle{display:block;margin-left:auto}
-  .main-nav{position:absolute;top:80px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;padding:20px 6vw;background:#fffaf4;border-bottom:1px solid var(--line)}
+  .main-nav{position:absolute;top:92px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;padding:20px 6vw;background:#fffaf4;border-bottom:1px solid var(--line)}
   .main-nav.open{display:flex}
   .main-nav a{padding:9px 0}
   .hero{min-height:680px;background-position:68% center}
@@ -143,8 +166,6 @@ button{font:inherit}
   .applications .application-grid{grid-template-columns:repeat(2,1fr)}
   .about{grid-template-columns:1fr;gap:45px}
   .contact-strip{flex-direction:column;text-align:center}
-  .site-footer{grid-template-columns:1fr}
-  .footer-item{border-right:0}
   .info-columns{grid-template-columns:1fr}
   .info-columns>div:first-child{border-right:0;border-bottom:1px solid var(--line);padding:0 0 20px}
   .measure-columns{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -160,5 +181,16 @@ button{font:inherit}
   .application-card{min-height:340px}
   .measure-columns{grid-template-columns:1fr}
   .contact-strip h2{font-size:42px}
-  .brand{width:170px}
+  .brand{width:142px}
+  .brand img{height:74px}
+  .application-card h3{font-size:22px}
+  .site-footer{min-height:420px;padding:62px 22px 26px;background-position:62% center}
+  .footer-content h2{font-size:40px}
+  .footer-description{font-size:14px}
+  .footer-whatsapp{width:100%;padding:14px 16px}
+  .footer-whatsapp img{width:42px;height:42px}
+  .footer-whatsapp b{font-size:11px}
+  .footer-whatsapp small{font-size:15px}
+  .footer-copyright{font-size:11px;line-height:1.55}
 }
+
